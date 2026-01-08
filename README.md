@@ -99,34 +99,34 @@ Each user record contains the following fields:
 - **Functionality**: Schedules and monitors data extraction from APIs
 - **Configuration**: DAGs for automated user data fetching and PostgreSQL loading
 
-###  **Apache Kafka + Zookeeper**
+### **Apache Kafka + Zookeeper**
 
 - **Purpose**: Real-time data streaming platform
 - **Functionality**: Streams user data from PostgreSQL to Spark in real-time
 - **Topics**: `users_created` topic for user registration events
 - **Scalability**: Handles high-throughput data streams with fault tolerance
 
-###  **Apache Spark**
+### **Apache Spark**
 
 - **Purpose**: Distributed stream processing engine
 - **Functionality**: Processes Kafka streams and applies data transformations
 - **Components**: Master node coordinates, worker nodes execute processing tasks
 - **Connectors**: Kafka and Cassandra connectors for seamless integration
 
-###  **Cassandra Database**
+### **Cassandra Database**
 
 - **Purpose**: NoSQL database for real-time analytics
 - **Keyspace**: `spark_streams` for organized data storage
 - **Table**: `created_users` with user profile information
 - **Benefits**: High availability, linear scalability, optimized for writes
 
-###  **PostgreSQL**
+### **PostgreSQL**
 
 - **Purpose**: Relational database for data staging and validation
 - **Functionality**: Temporary storage before streaming to Kafka
 - **Integration**: Connected to Airflow for automated data loading
 
-###  **Monitoring Tools**
+### **Monitoring Tools**
 
 - **Control Center**: Kafka cluster monitoring and management
 - **Schema Registry**: Ensures data consistency across pipeline stages
@@ -171,53 +171,53 @@ e2e-data-engineering/
 - **`docker-compose.yml`**: Defines all services (Kafka, Spark, Cassandra, etc.) and their configurations
 - **`requirements.txt`**: Python package dependencies for the project
 
-## What You'll Learn
+## What I've Learn
 
 This project provides hands-on experience with:
 
-###  **Data Engineering Fundamentals**
+### **Data Engineering Fundamentals**
 
 - Building end-to-end data pipelines from scratch
 - Implementing real-time vs batch processing patterns
 - Managing data flow between different systems and formats
 - Designing scalable and fault-tolerant architectures
 
-###  **Workflow Orchestration**
+### **Workflow Orchestration**
 
 - Creating and managing Airflow DAGs for automated workflows
 - Scheduling and monitoring ETL processes
 - Handling task dependencies and error recovery
 - Implementing data quality checks and validation
 
-###  **Stream Processing**
+### **Stream Processing**
 
 - Setting up Kafka for real-time data streaming
 - Configuring topics, partitions, and consumer groups
 - Managing schema evolution with Schema Registry
 - Monitoring stream health and performance
 
-###  **Distributed Computing**
+### **Distributed Computing**
 
 - Deploying Spark clusters with master and worker nodes
 - Writing Spark Streaming applications for real-time processing
 - Optimizing Spark jobs for throughput and latency
 - Connecting Spark to various data sources and sinks
 
-###  **Database Management**
+### **Database Management**
 
 - Designing Cassandra schemas for time-series data
 - Optimizing database performance for high-volume writes
 - Implementing data partitioning and replication strategies
 - Managing both SQL (PostgreSQL) and NoSQL (Cassandra) databases
 
-###  **DevOps & Infrastructure**
+### **DevOps & Infrastructure**
 
 - Containerizing complex multi-service applications
 - Managing service dependencies and networking
 - Implementing infrastructure as code with Docker Compose
 - Setting up monitoring and logging for distributed systems
 
-###  **Production Best Practices**
+### **Production Best Practices**
 
 - Error handling and fault tolerance in data pipelines
 - Implementing checkpointing for stream processing recovery
@@ -238,8 +238,8 @@ This project provides hands-on experience with:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/airscholar/e2e-data-engineering.git
-   cd e2e-data-engineering
+   git clone https://github.com/istyvnoub/real-time-Data-Streaming-Pipeline.git
+   cd real-time-Data-Streaming-Pipeline
    ```
 
 2. **Start all services:**
@@ -336,10 +336,6 @@ This project provides hands-on experience with:
 - **Clean Reset:** `docker-compose down -v && docker-compose up -d`
 
 ---
-
-## Contributing
-
-We welcome contributions! Please feel free to submit issues, fork the repository, and create pull requests for any improvements.
 
 ## License
 
